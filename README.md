@@ -11,7 +11,6 @@ You are **Arden**, an apprentice from the music school in Coda. Reach each guard
 The demo is a complete single-island adventure.
 
 - **Download:** [Nocturne_Demo.ngp](../../releases/latest/download/Nocturne_Demo.ngp)
-- **Game page:** [ngpc-dev.com/gn](https://ngpc-dev.com/gn/)
 
 It runs on a real NGPC with a flash cart, or in any NGPC emulator.
 
